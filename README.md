@@ -1,81 +1,32 @@
+# Hi, I'm Kanu Tomer
 
+I build AI and optimization software for logistics, full-stack web apps, and Windows apps for audio gear.
 
-<h1 align="center">Hi, I'm Kanu Tomer</h1>
+Right now I'm extending my dissertation on truck routing and 3D loading: [neural-3l-sdvrp](https://github.com/KanuTomer/neural-3l-sdvrp) plans delivery routes where every truck's boxes have to physically fit.
 
-<p align="center">
-Building software that combines <b>Full-Stack Development</b>, <b>AI</b>, and <b>Optimization</b>.
-</p>
+[LinkedIn](https://linkedin.com/in/kanu-tomer) · [YouTube](https://www.youtube.com/@adeadkid) · [Email](mailto:kanutomer2008@gmail.com)
 
-<p align="center">
+## AI and optimization
 
-<a href="https://github.com/KanuTomer">
-<img src="https://img.shields.io/github/followers/KanuTomer?style=for-the-badge">
-</a>
+- **[neural-3l-sdvrp](https://github.com/KanuTomer/neural-3l-sdvrp)** ([demo](https://adeadkid-3l-sdvrp-demo.hf.space)): a PyTorch attention model for vehicle routing with 3D loading. On 100 test problems with large, splittable orders, its routes were 2.9% shorter than my dissertation's baseline genetic algorithm.
+- **[LogiQuery](https://github.com/KanuTomer/AI-Data-Analyst)** ([demo](https://logiquery.vercel.app)): ask a logistics question in plain English and get the answer, the table and the SQL behind it. Execution accuracy went from 25% to 100% on 20 held-out questions.
+- **[GA-based Truck Loading](https://github.com/KanuTomer/GA-based-Truck-Loading)** ([demo](https://adeadkid-3l-sdvrp-demo.hf.space/ga/)): a genetic algorithm that plans routes and packs trucks, with an animated 3D view of the load.
 
-<a href="https://github.com/KanuTomer">
-<img src="https://img.shields.io/github/stars/KanuTomer?affiliations=OWNER&style=for-the-badge">
-</a>
+## Windows apps
 
-<img src="https://komarev.com/ghpvc/?username=KanuTomer&style=for-the-badge">
+- **[Bandwave](https://github.com/KanuTomer/Bandwave)**: an app and widget for Sony earbuds, starting with the WF-C710N. Battery, noise cancelling and custom EQs without your phone.
+- **[Tribit Connect](https://github.com/KanuTomer/tribit-connect)**: a live 9-band EQ for the Tribit XSound Plus 2, built on a Bluetooth protocol I reverse-engineered.
+- **[PresenterAI](https://github.com/KanuTomer/Presentation-Helper)**: a presentation copilot that finds supporting details in your local documents.
 
-</p>
+## Web
 
----
+- **[Lexora](https://github.com/KanuTomer/Lexora)** ([live](https://lexora-liard.vercel.app)): a study-material library where college classes share notes, assignments and past papers.
 
-# About Me
+## Tools I use
 
-- Full-Stack Developer
-- AI / Machine Learning
-- Logistics & Route Optimization
-- React & React Native
-- Coffee-powered debugging
+Python, PyTorch, FastAPI · TypeScript, React, Node.js · C++ · PostgreSQL, Supabase · Docker, GitHub Actions
 
----
-
-# Tech Stack
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java,cpp,javascript,react,nodejs,express,mongodb,postgres,docker,git,tailwind,vscode"/>
-
-</p>
-
----
-
-# Contribution Streak
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=KanuTomer&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-# Contributions
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/KanuTomer/KanuTomer/output/github-contribution-grid-snake-dark.svg">
-
-</p>
-
----
-
-# Connect
-
-<p align="center">
-
-<a href="https://linkedin.com/in/kanu-tomer">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
-</a>
-
-<a href="https://www.youtube.com/@adeadkid">
-<img src="https://img.shields.io/badge/YouTube-red?style=for-the-badge&logo=youtube">
-</a>
-
-<a href="mailto:kanutomer2008@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail">
-</a>
-
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KanuTomer/KanuTomer/output/github-contribution-grid-snake-dark.svg">
+  <img alt="Animated snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/KanuTomer/KanuTomer/output/github-contribution-grid-snake.svg">
+</picture>
